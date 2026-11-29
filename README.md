@@ -27,3 +27,14 @@ The implementation is coming soon. In the meantime, the [project page](https://c
 ## Citation
 
 The arXiv link and citation will be added once the preprint is available.
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=CMLab-Korea%2FarXiv-DOMINO&type=date&legend=top-left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=CMLab-Korea/arXiv-DOMINO&amp;type=date&amp;theme=dark&amp;legend=top-left">
+    <img alt="Star History Chart for DOMINO" src="https://api.star-history.com/chart?repos=CMLab-Korea/arXiv-DOMINO&amp;type=date&amp;legend=top-left">
+  </picture>
+</a>
+
+[View stargazers on GitHub](https://github.com/CMLab-Korea/arXiv-DOMINO/stargazers)
