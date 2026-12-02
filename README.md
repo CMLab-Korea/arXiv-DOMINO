@@ -12,7 +12,7 @@
 <sup>1</sup> Chung-Ang University · <sup>2</sup> NAVER AI Lab  
 <sup>*</sup> Equal contribution · <sup>†</sup> Co-corresponding authors
 
-[**Project Page & Interactive Demos**](https://cmlab-korea.github.io/DOMINO/)
+[**Project Page & Interactive Demos**](https://cmlab-korea.github.io/DOMINO/) · [**arXiv:2611.39488**](https://arxiv.org/abs/2611.39488)
 
 </div>
 
@@ -26,7 +26,19 @@ The implementation is coming soon. In the meantime, the [project page](https://c
 
 ## Citation
 
-The arXiv link and citation will be added once the preprint is available.
+Read the [arXiv preprint](https://arxiv.org/abs/2611.39488).
+
+```bibtex
+@misc{sung2026domino,
+  title = {{DOMINO}: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing},
+  author = {Sung, Jeahun and Choi, Seungho and Kim, Taekyung and Oh, Jihyong},
+  year = {2026},
+  eprint = {2611.39488},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.CV},
+  url = {https://arxiv.org/abs/2611.39488}
+}
+```
 
 ## Star History
 
